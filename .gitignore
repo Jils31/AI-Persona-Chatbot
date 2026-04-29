@@ -46,3 +46,7 @@ next-env.d.ts
 CLAUDE.md
 AGENTS.md
 .claude/
+
+# research / scratch (raw scraped content stays local; only synthesized prompts get committed)
+research/
+scripts/

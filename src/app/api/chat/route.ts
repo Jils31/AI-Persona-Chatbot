@@ -14,7 +14,7 @@ type ChatRequest = {
   messages: ChatMessage[];
 };
 
-const MODEL = "gemini-2.5-flash";
+ const MODEL = "gemini-2.5-flash-lite";  
 
 function isValidMessage(m: unknown): m is ChatMessage {
   return (

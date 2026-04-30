@@ -127,12 +127,6 @@ Error cases handled:
 - `500` — server missing `GEMINI_API_KEY`
 - `502` — Gemini auth failure or generic upstream error
 
-## Deployment (Vercel)
-
-1. Push this repo to GitHub.
-2. Import into [vercel.com/new](https://vercel.com/new).
-3. In **Environment Variables**, add `GEMINI_API_KEY` with your key.
-4. Deploy. Vercel auto-detects Next.js.
 
 ## Acknowledgments
 
@@ -142,7 +136,3 @@ System prompts grounded in public material from:
 - Scaler's own published interviews and lectures.
 
 Personas represent real people and aim to capture their public stances faithfully. They do not reflect any private views, and outputs should not be cited as direct statements.
-
-## License
-
-Educational / assignment use. Not affiliated with Scaler or InterviewBit.

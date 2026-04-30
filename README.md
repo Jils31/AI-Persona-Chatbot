@@ -23,10 +23,6 @@ A persona-based AI chatbot that lets you have real conversations with three Scal
 <img width="1512" height="860" alt="image" src="https://github.com/user-attachments/assets/96699c30-e497-4b0f-aa8e-8bd861905900" />
 
 
-| Empty state | Active conversation |
-| --- | --- |
-| _screenshot_ | _screenshot_ |
-
 ## Tech stack
 
 - **Next.js 16** (App Router) + **React 19** + **TypeScript**

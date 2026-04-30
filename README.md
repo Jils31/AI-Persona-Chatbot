@@ -4,7 +4,7 @@ A persona-based AI chatbot that lets you have real conversations with three Scal
 
 > Built for the Scaler **Prompt Engineering** assignment. Powered by Google Gemini 2.5 Flash Lite + Next.js 16 + Tailwind v4.
 
-**🌐 Live demo:** _add your Vercel URL here after deploying_
+**🌐 Live demo:** https://ai-persona-chatbot-phi.vercel.app/
 
 ---
 
